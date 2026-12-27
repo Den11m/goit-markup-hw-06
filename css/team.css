@@ -4,11 +4,13 @@
 
 .team-list {
   display: flex;
-  gap: 24px;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 72px 24px;
 }
 
 .team-card {
-  width: calc((100% - 72px) / 4);
+  width: 264px;
   border-radius: 0 0 4px 4px;
   background-color: #ffffff;
   box-shadow:
@@ -55,4 +57,10 @@
 
 .team-social-icon {
   fill: #f4f4fd;
+}
+
+@media screen and (min-width: 768px) {
+  .team-list {
+    row-gap: 64px;
+  }
 }
